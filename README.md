@@ -56,16 +56,16 @@ GiriProject/
 
    Or using uvicorn directly:
    ```bash
-   uvicorn main:app --reload --host 0.0.0.0 --port 8000
+   uvicorn main:app --reload --host 0.0.0.0 --port 8002
    ```
 
 ## Usage
 
 ### Access the API
 
-- **API Base URL**: http://localhost:8000
-- **Interactive Documentation**: http://localhost:8000/docs
-- **Alternative Documentation**: http://localhost:8000/redoc
+- **API Base URL**: http://localhost:8002
+- **Interactive Documentation**: http://localhost:8002/docs
+- **Alternative Documentation**: http://localhost:8002/redoc
 
 ### API Endpoints
 
@@ -108,7 +108,7 @@ GiriProject/
 
 1. **Create an address**:
    ```bash
-   curl -X POST "http://localhost:8000/addresses/" \
+   curl -X POST "http://localhost:8002/addresses/" \
    -H "Content-Type: application/json" \
    -d '{
      "street": "Times Square",
@@ -123,7 +123,7 @@ GiriProject/
 
 2. **Find nearby addresses**:
    ```bash
-   curl "http://localhost:8000/addresses/nearby/?lat=40.7580&lon=-73.9855&distance_km=5"
+   curl "http://localhost:8002/addresses/nearby/?lat=40.7580&lon=-73.9855&distance_km=5"
    ```
 
 ## Technical Details
