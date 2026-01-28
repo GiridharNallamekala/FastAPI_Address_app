@@ -57,16 +57,16 @@ def root():
         "message": "Address Book API has started successfully!",
         "status": "running",
         "documentation": {
-            "swagger_ui": "http://localhost:8000/docs",
-            "redoc": "http://localhost:8000/redoc"
+            "swagger_ui": "http://localhost:8002/docs",
+            "redoc": "http://localhost:8002/redoc"
         },
         "endpoints": {
-            "create_address": "POST http://localhost:8000/addresses/",
-            "get_all_addresses": "GET http://localhost:8000/addresses/",
-            "get_address_by_id": "GET http://localhost:8000/addresses/{id}",
-            "update_address": "PUT http://localhost:8000/addresses/{id}",
-            "delete_address": "DELETE http://localhost:8000/addresses/{id}",
-            "find_nearby": "GET http://localhost:8000/addresses/nearby/?lat={lat}&lon={lon}&distance_km={distance}"
+            "create_address": "POST http://localhost:8002/addresses/",
+            "get_all_addresses": "GET http://localhost:8002/addresses/",
+            "get_address_by_id": "GET http://localhost:8002/addresses/{id}",
+            "update_address": "PUT http://localhost:8002/addresses/{id}",
+            "delete_address": "DELETE http://localhost:8002/addresses/{id}",
+            "find_nearby": "GET http://localhost:8002/addresses/nearby/?lat={lat}&lon={lon}&distance_km={distance}"
         }
     }
 
@@ -171,4 +171,4 @@ def get_nearby_addresses(lat: float, lon: float, distance_km: float, db: Session
 # It's like opening the restaurant doors to customers
 if __name__ == "__main__":
     import uvicorn  # Web server software
-    uvicorn.run(app, host="127.0.0.1", port=8000)  # Start server on localhost:8000
+    uvicorn.run(app, host="127.0.0.1", port=8002)  # Start server on localhost:8002
